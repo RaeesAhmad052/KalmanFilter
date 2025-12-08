@@ -34,7 +34,6 @@ true_Vdot_down  = gradient(true_Vdown,true_time);
 true_Vdot_ned = [true_Vdot_north true_Vdot_east true_Vdot_down];
 
 N = length(true_time);
-
 true_C_ned2b = zeros(3,3,N);
 true_fb    = zeros(N,3);
 
